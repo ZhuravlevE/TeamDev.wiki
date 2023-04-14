@@ -5,4 +5,4 @@
 
 ***
 
-[Регламенты кодирования](https://github.com/ZhuravlevE/TeamDev/wiki/Регламенты-кодирования)
+[Регламенты кодирования](https://github.com/ZhuravlevE/TeamDev/wiki/Регламенты-кодироания)
