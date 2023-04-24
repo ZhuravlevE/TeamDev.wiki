@@ -6,4 +6,4 @@
 ***
 
 [Регламенты кодирования](../../wiki/Регламенты-кодироания)<br>
-[p3express](../../wiki/p3express)
+[p3express](https://github.com/ZhuravlevE/TeamDev/wiki/p3express)
